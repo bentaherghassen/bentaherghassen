@@ -11,7 +11,7 @@ I work primarily with Python and its backend ecosystem, including Django, Flask,
 - ♿ Accessibility advocate and blind developer working with assistive technologies
 - 🤝 Interested in meaningful collaborations and practical software projects
 
-[Portfolio](https://bentaherghassen.com) · [GitHub](https://github.com/bentaherghassen) · [LinkedIn](https://www.linkedin.com/in/bouzidighassen) · [X](https://x.com/bentaherghassen) · [Email](mailto:contact@bentaherghassen.com)
+[Portfolio](https://portfolio.bentaherghassen.com) · [GitHub](https://github.com/bentaherghassen) · [LinkedIn](https://www.linkedin.com/in/bouzidighassen) · [X](https://x.com/bentaherghassen) · [Email](mailto:contact@bentaherghassen.com)
 
 ---
 
@@ -106,7 +106,7 @@ A customer loyalty and rewards application concept and implementation.
 
 I’m open to collaborating on backend development, Python projects, AI-powered products, developer tools, and accessibility-focused software.
 
-- **Portfolio:** https://bentaherghassen.com
+- **Portfolio:** https://portfolio.bentaherghassen.com
 - **LinkedIn:** https://www.linkedin.com/in/bouzidighassen
 - **GitHub:** https://github.com/bentaherghassen
 - **Email:** contact@bentaherghassen.com
