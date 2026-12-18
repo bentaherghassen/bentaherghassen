@@ -1,11 +1,116 @@
-# 💫 $ Whoami :
-Hi, I’m Ghassen Ben Taher 👋<br>I’m a Python Backend Developer from Tunisia with a passion for building scalable web applications, AI-powered solutions, and accessible digital experiences.<br>I primarily work with Python, Django, Flask, and modern web technologies to design clean architectures, build RESTful APIs, automate workflows, and create applications that solve real-world problems.<br>I believe great software is more than just code—it’s software that is reliable, maintainable, secure, and accessible to everyone.<br><br>$ accessibility <br><br>Accessibility isn’t just something I build—it’s something I live every day.<br>I am a blind software developer, and my entire development workflow is powered by assistive technologies, including screen readers such as NVDA on Windows and TalkBack on Android.<br>This experience has given me a unique perspective on software engineering. It allows me to identify accessibility issues that many developers never encounter and to build products that are usable by a wider audience.<br>I strongly believe accessibility should be considered from the beginning of every project—not added as an afterthought.<br><br>Note: Because I work using assistive technologies, some visually intensive tasks may require additional time or an alternative workflow. This never changes my commitment to delivering high-quality, professional results.<br>I also enjoy exploring artificial intelligence, backend architecture, developer tools, automation, and creating content that helps others learn.<br><br>$ let’s_connect <br><br>I’m always interested in collaborating on meaningful projects, contributing to open-source software, and working with teams that value quality, accessibility, and continuous learning.
+# Ghassen Ben Taher
 
+**Backend Developer | Python, Django & FastAPI | AI-Powered Applications | Accessibility Advocate**
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=bentaherghassen&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=bentaherghassen&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=bentaherghassen&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I’m a Tunisia-based software developer focused on building reliable backend systems, useful web and mobile applications, and accessible digital experiences.
 
+I work primarily with Python and its backend ecosystem, including Django, Flask, and FastAPI. I enjoy turning real-world requirements into maintainable software through thoughtful architecture, secure APIs, database design, automation, and testing.
+
+- 🌍 Based in Tunisia
+- 💻 Focus: backend engineering, API development, application architecture, and AI integrations
+- ♿ Accessibility advocate and blind developer working with assistive technologies
+- 🤝 Interested in meaningful collaborations and practical software projects
+
+[Portfolio](https://bentaherghassen.com) · [GitHub](https://github.com/bentaherghassen) · [LinkedIn](https://www.linkedin.com/in/bouzidighassen) · [X](https://x.com/bentaherghassen) · [Email](mailto:contact@bentaherghassen.com)
+
+---
+
+## About me
+
+My development work combines backend engineering with a strong interest in accessibility and inclusive product design.
+
+As a blind developer, I use screen readers and assistive technologies as part of my everyday workflow, including **NVDA on Windows** and **TalkBack on Android**. This experience influences how I approach software: accessible interaction, semantic structure, keyboard support, clear feedback, and inclusive user experiences should be considered from the start.
+
+I also explore AI-assisted features, developer tools, automation, and ways to make complex workflows easier for people to use.
+
+## What I build
+
+- **Backend systems and APIs** — authentication, authorization, data modelling, integrations, and maintainable service architecture.
+- **AI-powered applications** — focused assistants, AI integrations, and workflow automation with appropriate boundaries and user control.
+- **Web and mobile products** — practical applications with consistent backend services and user experiences.
+- **Accessible software** — interfaces designed to work with screen readers, keyboard navigation, and assistive technologies.
+- **Production foundations** — testing, background jobs, database migrations, Docker, CI workflows, and deployment configuration.
+
+## Featured projects
+
+A selection of projects that represent the areas I enjoy building in. Some projects are private or under active development, so their source code may not be publicly accessible.
+
+### AccessPilot
+An accessibility-focused software project exploring tools and workflows that help teams identify and address digital accessibility issues.
+
+**Focus:** accessibility, inclusive design, frontend and backend integration.
+
+### RenalCare
+A dialysis and nutrition support application shaped by the challenges of managing nutrition and everyday information during dialysis. It includes patient-focused workflows and an AI assistant designed around relevant, authenticated user context.
+
+**Focus:** healthcare software, patient-centered design, AI integration, and secure user context.
+
+### Smart Job Hunter
+A job discovery and application-management platform with explainable job matching, application preparation, notifications, and web and mobile clients.
+
+**Technology:** FastAPI, SQLAlchemy, PostgreSQL, React, React Native, Expo, Redis, and Celery.
+
+### Silver Journey
+A product-focused application project involving web and mobile development.
+
+**Focus:** application engineering, user workflows, and cross-platform development.
+
+### LoyalBrew
+A customer loyalty and rewards application concept and implementation.
+
+**Focus:** product development, customer experiences, and application workflows.
+
+## Technical skills
+
+**Languages**
+- Python, JavaScript, TypeScript, SQL, HTML, CSS
+
+**Backend**
+- Django, Django REST Framework, Flask, FastAPI
+- REST APIs, SQLAlchemy, authentication, authorization
+- Celery, Redis, background processing
+
+**Frontend and mobile**
+- React, React Native, Expo
+- Bootstrap, Tailwind CSS, Vite
+
+**Databases**
+- PostgreSQL, MySQL, SQLite, MongoDB
+
+**Tools and delivery**
+- Git, GitHub, GitHub Actions, Docker
+- Linux, Windows, Nginx, Gunicorn
+- Netlify, Cloudflare
+
+**AI and integrations**
+- OpenAI APIs, Google Gemini APIs, third-party API integrations
+
+**Accessibility**
+- NVDA, TalkBack, semantic HTML, keyboard accessibility, screen-reader-friendly interaction patterns
+
+## How I approach engineering
+
+- Build for people and real use cases, not just feature lists.
+- Keep business logic, data access, and presentation concerns clearly separated.
+- Treat security, privacy, and authorization as core requirements.
+- Write tests for important behavior and edge cases.
+- Prefer understandable documentation and maintainable code.
+- Include accessibility in design and development from the beginning.
+- Use AI as a tool while keeping important decisions and actions transparent and under user control.
+
+## GitHub activity
+
+[![GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=bentaherghassen&theme=github-compact&hide_border=true)](https://github.com/bentaherghassen)
+
+## Let's connect
+
+I’m open to collaborating on backend development, Python projects, AI-powered products, developer tools, and accessibility-focused software.
+
+- **Portfolio:** https://bentaherghassen.com
+- **LinkedIn:** https://www.linkedin.com/in/bouzidighassen
+- **GitHub:** https://github.com/bentaherghassen
+- **Email:** contact@bentaherghassen.com
+
+---
+
+*Building useful software. Making technology more accessible.*
